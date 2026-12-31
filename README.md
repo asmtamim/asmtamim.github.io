@@ -15,7 +15,7 @@ My personal portfolio site for sharing projects, writing, and ideas across softw
 
 This repository contains the source for my GitHub Pages site. The pages and blog posts are written in Markdown and built with Jekyll using the [Minimal Mistakes](https://github.com/mmistakes/minimal-mistakes) theme.
 
-New blog posts live in `_posts/` and use Jekyll’s dated filename format, such as `YYYY-MM-DD-story-title.md`. Shared images and other files live in `assets/`. Changes pushed to the `main` branch are published by GitHub Pages.
+New blog posts live in `_posts/` and use Jekyll’s dated filename format, such as `YYYY-MM-DD-title.md`. Shared images and other files live in `assets/`. Changes pushed to the `main` branch are published by GitHub Pages.
 
 ## Elsewhere
 
