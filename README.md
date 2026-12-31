@@ -1,16 +1,15 @@
 # Tamim’s Log
 
-My personal website and blog for sharing selected projects, writing, and ideas across software engineering and everyday life.
+My personal portfolio site for sharing projects, writing, and ideas across software & data engineering and everyday life.
 
 **Visit the site:** [asmtamim.github.io](https://asmtamim.github.io/)
 
 | Section | Link |
 | --- | --- |
 | Home | [About me and site highlights](https://asmtamim.github.io/) |
-| Writing | [Stories and notes](https://asmtamim.github.io/posts/) |
+| Posts | [Stories and notes](https://asmtamim.github.io/posts/) |
 | Portfolio | [Selected projects](https://asmtamim.github.io/portfolio/) |
 | Contact | [Get in touch](https://asmtamim.github.io/contact/) |
-| RSS | [Subscribe to new posts](https://asmtamim.github.io/feed.xml) |
 
 ## About this repository
 
