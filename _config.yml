@@ -4,7 +4,7 @@ url: "https://asmtamim.github.io"
 baseurl: ""
 theme: minima
 
-author: Sirajum Munir Tamim
+author: "© Sirajum Munir Tamim"
 
 plugins:
   - jekyll-feed
