@@ -1,16 +1,20 @@
-title: Tamim's Log
-description: Stories and notes by Tamim
+title: "Tamim’s Log"
+title_separator: "—"
+description: "Stories, projects, and notes by Tamim."
 url: "https://asmtamim.github.io"
 baseurl: ""
-theme: minima
-header_pages:
-  - index.md
-  - posts.md
-  - portfolio.md
-  - contact.md
-
-author: "© Sirajum Munir Tamim"
-
+permalink: /:categories/:year/:month/:day/:title.html
+remote_theme: mmistakes/minimal-mistakes@4.28.1
+minimal_mistakes_skin: "air"
+locale: "en-US"
+name: "Sirajum Munir Tamim"
+author:
+  name: "Sirajum Munir Tamim"
+  links:
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/asmtamim"
 plugins:
+  - jekyll-include-cache
   - jekyll-feed
   - jekyll-seo-tag
