@@ -8,10 +8,10 @@ header:
   overlay_color: "#203044"
   overlay_filter: "0.75"
   actions:
-    - label: "Read the writing"
-      url: "/posts/"
-    - label: "View the portfolio"
+    - label: "View my portfolio"
       url: "/portfolio/"
+    - label: "Read my articles"
+      url: "/posts/"
 ---
 
 <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
