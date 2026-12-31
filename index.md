@@ -14,7 +14,7 @@ header:
       url: "/portfolio/"
 ---
 
-<img src="/assets/profile.jpg" alt="Tamim’s profile photo" width="180" style="border-radius: 50%; float: left; margin: 0 1.5rem 1rem 0;">
+<img src="/assets/profile.jpg" alt="Tamim’s profile photo" width="180" style="border-radius: 0%; float: left; margin: 0 1.5rem 1rem 0;">
 
 ## Hello, I’m Tamim
 
