@@ -1,0 +1,12 @@
+title: Tamim's Log
+description: Stories and notes by Tamim
+url: "https://asmtamim.github.io"
+baseurl: ""
+theme: minima
+
+author:
+  name: Sirajum Munir Tamim
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
