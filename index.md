@@ -18,8 +18,8 @@ header:
   <img src="/assets/profile.jpg" alt="Tamim’s profile photo" width="180" height="180" style="object-fit: cover; border: 1px solid #d1d5db; border-radius: 4px; flex: 0 0 180px;">
 
   <div style="flex: 1 1 320px;">
-    <h2>Hello, I’m Tamim</h2>
-    <p>I’m a software engineer and curious writer. This is my home for projects, stories, and ideas from across technology and everyday life.</p>
+    <h2>Sirajum Munir Tamim</h2>
+    <p>Hi, I’m a software & data solution engineer and curious writer. This is my home for projects, stories, and ideas from across technology and everyday life.</p>
   </div>
 </div>
 
