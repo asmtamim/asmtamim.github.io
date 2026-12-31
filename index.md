@@ -3,6 +3,7 @@ layout: splash
 title: Home
 permalink: /
 excerpt: "Projects, stories, and ideas across technology and everyday life."
+author_profile: true
 header:
   overlay_color: "#203044"
   overlay_filter: "0.75"
