@@ -2,7 +2,7 @@
 layout: splash
 title: Hello
 permalink: /
-excerpt: "Projects, stories, and ideas across technology and everyday life."
+excerpt: "I am never wrong to do the right thing, am I ?"
 author_profile: true
 header:
   overlay_color: "#203044"
