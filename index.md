@@ -2,7 +2,7 @@
 layout: splash
 title: Hello
 permalink: /
-excerpt: "I am never wrong to do the right thing, am I ?"
+excerpt: "I am never WRONG to do the RIGHT thing, am I ?"
 author_profile: true
 header:
   overlay_color: "#203044"
