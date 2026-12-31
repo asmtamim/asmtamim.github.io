@@ -1,15 +1,24 @@
 ---
-layout: home
+layout: splash
 title: Home
-list_title: Latest writing
+permalink: /
+excerpt: "Projects, stories, and ideas across technology and everyday life."
+header:
+  overlay_color: "#203044"
+  overlay_filter: "0.75"
+  actions:
+    - label: "Read the writing"
+      url: "/posts/"
+    - label: "View the portfolio"
+      url: "/portfolio/"
 ---
 
-## Welcome
+## Hello, I’m Tamim
 
-I’m Tamim. Here, I share stories, ideas, and selected work.
+I’m a software engineer and curious writer. This is my home for projects, stories, and ideas from across technology and everyday life.
 
 ## Explore
 
-- [Portfolio](/portfolio/) — projects and things I’ve worked on
-- [Posts](/posts/) — browse all writing
-- [Contact](/contact/) — get in touch
+- **[Writing](/posts/)** — essays, stories, and notes on topics I’m thinking about.
+- **[Portfolio](/portfolio/)** — selected projects and work.
+- **[Contact](/contact/)** — get in touch.
