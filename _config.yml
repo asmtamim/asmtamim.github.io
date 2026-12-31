@@ -3,6 +3,11 @@ description: Stories and notes by Tamim
 url: "https://asmtamim.github.io"
 baseurl: ""
 theme: minima
+header_pages:
+  - index.md
+  - posts.md
+  - portfolio.md
+  - contact.md
 
 author: "© Sirajum Munir Tamim"
 
