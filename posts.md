@@ -1,6 +1,8 @@
 ---
-layout: home
-title: Posts
+layout: posts
+title: Writing
 permalink: /posts/
-list_title: All posts
+excerpt: "Essays, stories, and notes on topics I’m thinking about."
 ---
+
+A collection of my writing, organized by year.
