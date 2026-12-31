@@ -14,11 +14,14 @@ header:
       url: "/portfolio/"
 ---
 
-<img src="/assets/profile.jpg" alt="Tamim’s profile photo" width="180" style="border-radius: 0%; float: left; margin: 0 1.5rem 1rem 0;">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin-bottom: 2rem;">
+  <img src="/assets/profile.jpg" alt="Tamim’s profile photo" width="180" height="180" style="object-fit: cover; border: 1px solid #d1d5db; border-radius: 4px; flex: 0 0 180px;">
 
-## Hello, I’m Tamim
-
-I’m a software engineer and curious writer. This is my home for projects, stories, and ideas from across technology and everyday life.
+  <div style="flex: 1 1 320px;">
+    <h2>Hello, I’m Tamim</h2>
+    <p>I’m a software engineer and curious writer. This is my home for projects, stories, and ideas from across technology and everyday life.</p>
+  </div>
+</div>
 
 ## Explore
 
