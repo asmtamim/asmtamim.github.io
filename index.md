@@ -1,6 +1,6 @@
 ---
 layout: splash
-title: Home
+title: Hello
 permalink: /
 excerpt: "Projects, stories, and ideas across technology and everyday life."
 author_profile: true
